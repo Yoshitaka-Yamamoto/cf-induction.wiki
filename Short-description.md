@@ -10,9 +10,9 @@ This page explains how to use the latest version (ver. 0.45) of CF-induction.
 Given a background theory B, examples E, and mode declarations M, 
 CF-induction generates a hypothesis H such that 
 
-* A)  B ∧ H entails E;
-* B)  B ∧ H is consistent;
-* C)  H belongs to the mode language L(M)  
+*   B ∧ H entails E;
+*   B ∧ H is consistent;
+*   H belongs to the mode language L(M)  
 
 B,  E  and H  are represented as a full-clausal theory that can include non-Horn clauses.
 
